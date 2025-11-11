@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domo Serra Preta - Sua Experiência Será Absolutamente Inesquecível!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="new_logo_construction_transparent.png" alt="Domo Serra Preta" class="logo-image">
+                    <span>DOMO SERRA PRETA</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">INÍCIO</a></li>
+                    <li><a href="#hotel">O HOTEL</a></li>
+                    <li><a href="#acomodacoes">ACOMODAÇÕES</a></li>
+                    <li><a href="#galeria">GALERIA</a></li>
+                    <li><a href="#localizacao">LOCALIZAÇÃO</a></li>
+                    <li><a href="#contato">FALE CONOSCO</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">DOMO SERRA PRETA</h1>
+            <p class="hero-subtitle">SUA EXPERIÊNCIA SERÁ ABSOLUTAMENTE INESQUECÍVEL!</p>
+            <div class="hero-features">
+                <div class="feature">
+                    <i class="fas fa-leaf"></i>
+                    <span>Natureza Exuberante</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-spa"></i>
+                    <span>Conforto & Relaxamento</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-swimming-pool"></i>
+                    <span>Lazer Completo</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Reservation Form -->
+        <div class="reservation-card">
+            <h3>Reserve Sua Estadia</h3>
+            <form id="reservationForm" class="reservation-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkin">Data de Entrada</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Data de Saída</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quartos">Quartos</label>
+                        <select id="quartos" name="quartos" required>
+                            <option value="1">1 Quarto</option>
+                            <option value="2">2 Quartos</option>
+                            <option value="3">3 Quartos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="hospedes">Total de Hóspedes</label>
+                        <select id="hospedes" name="hospedes" required>
+                            <option value="1">1 Hóspede</option>
+                            <option value="2">2 Hóspedes</option>
+                            <option value="3">3 Hóspedes</option>
+                            <option value="4">4 Hóspedes</option>
+                            <option value="5">5 Hóspedes</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="adultos">Adultos</label>
+                        <select id="adultos" name="adultos" required>
+                            <option value="1">1 Adulto</option>
+                            <option value="2">2 Adultos</option>
+                            <option value="3">3 Adultos</option>
+                            <option value="4">4 Adultos</option>
+                            <option value="5">5 Adultos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="criancas">Crianças</label>
+                        <select id="criancas" name="criancas">
+                            <option value="0">0 Crianças</option>
+                            <option value="1">1 Criança</option>
+                            <option value="2">2 Crianças</option>
+                            <option value="3">3 Crianças</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="cupom">Cupom de Desconto (opcional)</label>
+                    <input type="text" id="cupom" name="cupom" placeholder="Digite seu cupom">
+                </div>
+                <button type="submit" class="btn-reservar">
+                    <i class="fas fa-calendar-check"></i>
+                    RESERVAR AGORA
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="hotel" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Domo Serra Preta</h2>
+                    <p>O Hotel Domo Serra Preta oferece uma experiência única com um domo exclusivo que combina design moderno, vista panorâmica e jacuzzi aquecida. Este refúgio perfeito proporciona charme, privacidade e a serenidade da natureza, ideal para quem busca um ambiente acolhedor e sofisticado.</p>
+                    
+                    <p>Além disso, o espaço conta com uma série de comodidades, como lareira para noites românticas, café da manhã com sabores frescos e regionais, cinema privativo, piscina com hidromassagem, cozinha equipada, sala de jogos, lounge moderno e churrasqueira para momentos ao ar livre.</p>
+                    
+                    <p>O domo está localizado em uma área privilegiada, rodeada pela beleza da serra, oferecendo conforto e sofisticação. O acesso ao local é totalmente reservado, com entrada em um condomínio fechado que garante segurança e tranquilidade, proporcionando uma estadia inesquecível e exclusiva.</p>
+                    
+                    <div class="nature-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-tree"></i>
+                            <span>Rodeado pela Serra</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-sun"></i>
+                            <span>Vista para o Pôr do Sol</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-fire"></i>
+                            <span>Fire Place do Lago</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="project_images/hotel_natureza_luxo_1.jpg" alt="Domo Serra Preta - Vista Externa">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations Section -->
+    <section id="acomodacoes" class="accommodations">
+        <div class="container">
+            <h2>Nossos Quartos e Suítes</h2>
+            <div class="accommodation-card">
+                <div class="accommodation-image">
+                    <img src="project_images/hotel_natureza_luxo_2.jpg" alt="Domo Resort">
+                </div>
+                <div class="accommodation-content">
+                    <h3>DOMO RESORT</h3>
+                    <p>O DOMO COMPORTA 5 PESSOAS (ADULTOS E CRIANÇAS) SENDO 2 NO PAVIMENTO PRINCIPAL, E 3 NO PAVIMENTO DE BAIXO. A hospedagem inclui acesso ao Deck Principal com estacionamento, banheiros, cozinha completa, churrasqueira, café da manhã, sistema de som, lounge, cinema, jogos, lareira, piscina privativa com borda infinita, rede suspensa e parede de vidro com vista para o pôr do Sol.</p>
+                    
+                    <div class="accommodation-features">
+                        <div class="feature-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Fire Place do lago incluso, com fogo de chão a lenha todas as noites</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-coffee"></i>
+                            <span>Café da Manhã: 7h às 9h – incluso na diária</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-wifi"></i>
+                            <span>Amenities especiais, roupas de cama e banho, Free WiFi</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-utensils"></i>
+                            <span>Louças, copos, eletrodomésticos e utensílios de cozinha</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities">
+        <div class="container">
+            <h2>Serviços Disponíveis</h2>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fas fa-car"></i>
+                    <span>Estacionamento</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <span>Wi-Fi</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-concierge-bell"></i>
+                    <span>Serviço de quarto</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-tv"></i>
+                    <span>Sala de TV</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-swimming-pool"></i>
+                    <span>Piscina</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wine-bottle"></i>
+                    <span>Frigobar</span>
+                </div>
+
+                <div class="amenity-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Recepção 24h</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-snowflake"></i>
+                    <span>Ar Condicionado</span>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wheelchair"></i>
+                    <span>Acessibilidade</span>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>O que dizem nossos hóspedes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Uma das melhores e incríveis experiências vividas! Com certeza voltamos com gratidão e mais uma grande memória pra conta! Tudo foi excelente e perfeito! Nos sentimos mt bem recepcionados e encantados com a beleza e conforto."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Joyce</strong>
+                        <span>- Google</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Experiência única! Assim seria minha descrição. Não é somente um hotel mas uma experiência. O quarto/dome é um espetáculo. Algo meio surreal no meio de uma cidade tão simples. O serviço maravilhoso, o café da manhã vem de uma padaria local maravilhosa e é entregue em sextas de piquenique."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Ana</strong>
+                        <span>- Google</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"O Domo Serra Preta é um lugar incrível, mágico e aconchegante, ele é tudo que mostra na internet, um ambiente limpo, agradável e confortável, dono de uma vista lindíssima!!!!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Wellyson</strong>
+                        <span>- Google</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2>Conheça nosso hotel</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="project_images/natureza_exuberante_1.jpg" alt="Natureza Exuberante">
+                </div>
+                <div class="gallery-item">
+                    <img src="project_images/lazer_ao_ar_livre_1.webp" alt="Lazer ao Ar Livre">
+                </div>
+                <div class="gallery-item">
+                    <img src="project_images/lazer_ao_ar_livre_2.jpg" alt="Área de Lazer">
+                </div>
+                <div class="gallery-item">
+                    <img src="project_images/conforto_rustico_1.jpg" alt="Conforto Rústico">
+                </div>
+                <div class="gallery-item">
+                    <img src="project_images/conforto_rustico_2.jpg" alt="Interior Confortável">
+                </div>
+                <div class="gallery-item">
+                    <img src="project_images/hotel_natureza_luxo_3.jpg" alt="Hotel na Natureza">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="localizacao" class="location">
+        <div class="container">
+            <h2>Nossa Localização</h2>
+            <p>Encontre-nos no coração da natureza paraibana, em Alagoa Nova - PB</p>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.8!2d-35.7172!3d-7.0469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMDInNDguNyJTIDM1wrA0Mycw!5e0!3m2!1spt-BR!2sbr!4v1694123456789!5m2!1spt-BR!2sbr"
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            
+            <div class="location-info">
+                <div class="location-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Endereço</h4>
+                        <p>7°02'48.7"S 35°43'02.2"W<br>Alagoa Nova, Paraíba - Brasil</p>
+                    </div>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-car"></i>
+                    <div>
+                        <h4>Como Chegar</h4>
+                        <p>Acesso pela BR-230, saída para Alagoa Nova<br>Coordenadas: 7°02'48.7"S 35°43'02.2"W</p>
+                    </div>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-globe"></i>
+                    <div>
+                        <h4>Coordenadas GPS</h4>
+                        <p>Latitude: -7.0469<br>Longitude: -35.7172</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Como podemos te ajudar?</h2>
+            <p>Nossa equipe está pronta para fornecer todas as informações que você precisa e garantir a melhor experiência possível! Entre em contato conosco!</p>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Seu telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="newsletter">
+                            <label for="newsletter">Aceito receber conteúdos, comunicações e ações promocionais do hotel.</label>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>7°02'48.7"S 35°43'02.2"W<br>Alagoa Nova, Paraíba - Brasil</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>+55 (83) 9999-9999</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@domoserrapreta.com.br</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SOBRE O HOTEL</h4>
+                    <ul>
+                        <li><a href="#hotel">Nossa História</a></li>
+                        <li><a href="#acomodacoes">Acomodações</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>CONTATOS</h4>
+                    <ul>
+                        <li><a href="#contato">Fale Conosco</a></li>
+                        <li><a href="tel:+5583999999999">+55 (83) 9999-9999</a></li>
+                        <li><a href="mailto:contato@domoserrapreta.com.br">contato@domoserrapreta.com.br</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>POLÍTICAS</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Política de Cancelamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Domo Serra Preta. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <div class="whatsapp-button">
+        <a href="https://wa.me/5583999999999?text=Olá! Gostaria de fazer uma reserva no Domo Serra Preta." target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
